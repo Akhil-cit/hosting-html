@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+/* ORGANIZERS */
+.organizer-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.card {
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #4285F4;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* EVENTS */
+.event-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.event-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: scale(1.03);
+}
+
+/* COUNTDOWN */
+#timer {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: #4285F4;
+}
+
+/* FORM */
+form {
+    margin: auto;
+    max-width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4285F4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3367d6;
+}
+
+/* GALLERY */
+.gallery {
+    text-align: center;
+}
+
+#gallery-container {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+#gallery-container img {
+    width: 140px;
+    height: 140px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+/* HEADER */
+.header {
+    padding: 10px 20px;
+}
+
+/* LOGO + TEXT ALIGN */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* LOGO IMAGE */
+.logo {
+    width: 150px;
+    height: 50px;
+    object-fit: contain;
+}
+.header {
+    padding: 20px;
+    background: #e9ecef;
+}
+
+/* FLEX ALIGN FIX */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* keep left */
+    gap: 20px;
+}
+
+/* LOGO SIZE FIX */
+.logo {
+    width: 150px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* TITLE FIX */
+.logo-container h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.past-events {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.past-events h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.past-events-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.past-event-card {
+    width: 260px;
+    text-align: center;
+}
+
+.past-event-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.date {
+    color: #5f6368;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.past-event-card h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.event-link {
+    display: block;
+    font-size: 15px;
+    color: #1a73e8;
+    text-decoration: none;
+    margin: 5px 0;
+}
+
+.event-link:hover {
+    text-decoration: underline;
+}
+
+.location {
+    font-size: 13px;
+    color: #5f6368;
+    margin-top: 5px;
+}
